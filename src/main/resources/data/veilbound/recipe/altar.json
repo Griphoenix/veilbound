@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SOS",
+    "OOO"
+  ],
+  "key": {
+    "S": {
+      "item": "veilbound:shard"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    }
+  },
+  "result": {
+    "id": "veilbound:altar",
+    "count": 1
+  }
+}

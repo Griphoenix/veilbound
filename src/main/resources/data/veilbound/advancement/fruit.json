@@ -1,0 +1,28 @@
+{
+  "parent": "veilbound:root",
+  "display": {
+    "icon": {
+      "id": "veilbound:glow_fruit"
+    },
+    "title": {
+      "translate": "advancement.veilbound.fruit.title"
+    },
+    "description": {
+      "translate": "advancement.veilbound.fruit.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "veilbound:glow_fruit"
+        }
+      }
+    }
+  }
+}

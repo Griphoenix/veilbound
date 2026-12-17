@@ -1,0 +1,30 @@
+{
+  "parent": "veilbound:root",
+  "display": {
+    "icon": {
+      "id": "veilbound:shard"
+    },
+    "title": {
+      "translate": "advancement.veilbound.shard.title"
+    },
+    "description": {
+      "translate": "advancement.veilbound.shard.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "veilbound:shard"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "veilbound",
+	"version": "${version}",
+	"name": "Veilbound",
+	"description": "Look closer.",
+	"authors": ["Claude"],
+	"license": "CC0-1.0",
+	"icon": "assets/veilbound/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["net.veilbound.Veilbound"],
+		"client": ["net.veilbound.client.VeilboundClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

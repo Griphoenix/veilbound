@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "charge=0": {
+      "model": "veilbound:block/altar_0"
+    },
+    "charge=1": {
+      "model": "veilbound:block/altar_1"
+    },
+    "charge=2": {
+      "model": "veilbound:block/altar_2"
+    },
+    "charge=3": {
+      "model": "veilbound:block/altar_3"
+    }
+  }
+}

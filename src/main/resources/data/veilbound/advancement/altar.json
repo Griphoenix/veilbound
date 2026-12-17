@@ -1,0 +1,31 @@
+{
+  "parent": "veilbound:root",
+  "display": {
+    "icon": {
+      "id": "veilbound:altar"
+    },
+    "title": {
+      "translate": "advancement.veilbound.altar.title"
+    },
+    "description": {
+      "translate": "advancement.veilbound.altar.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "veilbound:altar"
+          }
+        ]
+      }
+    }
+  }
+}

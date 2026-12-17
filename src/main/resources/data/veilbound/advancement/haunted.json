@@ -1,0 +1,28 @@
+{
+  "parent": "veilbound:root",
+  "display": {
+    "icon": {
+      "id": "veilbound:hollow_heart"
+    },
+    "title": {
+      "translate": "advancement.veilbound.haunted.title"
+    },
+    "description": {
+      "translate": "advancement.veilbound.haunted.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "veilbound:haunting": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DSD",
+    " S ",
+    " T "
+  ],
+  "key": {
+    "S": {
+      "item": "veilbound:shard"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "T": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "veilbound:whisper_blade",
+    "count": 1
+  }
+}
